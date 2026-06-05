@@ -7,7 +7,14 @@
     "dev": "turbo dev",
     "lint": "turbo lint",
     "format": "turbo format",
-    "typecheck": "turbo typecheck"
+    "typecheck": "turbo typecheck",
+    "dev:web": "turbo run dev --filter=web",
+    "build:web": "turbo run build --filter=web",
+    "lint:web": "turbo run lint --filter=web",
+    "dev:inventory": "turbo run dev --filter=inventory",
+    "build:inventory": "turbo run build --filter=inventory",
+    "dev:mf-checkout": "turbo run dev --filter=mf-checkout",
+    "build:mf-checkout": "turbo run build --filter=mf-checkout"
   },
   "devDependencies": {
     "@workspace/eslint-config": "workspace:*",
