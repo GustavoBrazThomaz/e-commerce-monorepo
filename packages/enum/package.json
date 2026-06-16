@@ -1,0 +1,14 @@
+{
+  "name": "@workspace/enum",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "license": "PROPRIETARY",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.ts",
+    "./sizes": "./sizes.ts"
+  }
+}
